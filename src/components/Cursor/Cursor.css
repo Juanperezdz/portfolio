@@ -1,0 +1,81 @@
+.background {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 25vw;
+    height: 25vw;
+    background: radial-gradient(circle at center, #F2B05F 0%, #fdfff7 100%);
+    border-radius: 50%;
+    /*filter: blur(80px); /* SOFT edges */
+    pointer-events: none;
+    transform: translate(-50%, -50%) scale(1);
+    z-index: 0;
+}
+
+.cursor {
+    height: 25px;
+    width: 25px;
+    border: 2px solid rgba(44, 44, 44, .7);
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    background-color: transparent;
+    z-index: 1000;
+}
+
+.cursor-dot {
+    height: 4px;
+    width: 4px;
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    background-color: rgba(44, 44, 44, .7);
+    z-index: 9999;
+}
+
+.cursor-inner {
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+    position: fixed;
+    background-color: rgba(44, 44, 44, .2);
+    pointer-events: none;
+    z-index: 9998;
+    transform: scale(3);
+}
+
+
+.cursor.tooltip-active, .cursor-dot.tooltip-active {
+    display: none;
+}
+
+.cursor-inner.tooltip-active {
+    height: 0;
+    width: 0;
+}
+
+.tooltip {
+    position: absolute;
+    z-index: 20;
+    top: 50%;
+    left: 50%;
+    opacity: 0;
+    transform: translate(16px, 16px) scale(0);
+    background-color: var(--primary);
+    padding: 6px 12px;
+    border-radius: 20px;
+    transform-origin: left top;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .2);
+    transition: opacity 0.2s, transform 0.2s, background-color 0.4s, box-shadow 0.4s;
+}
+
+.tooltip.active {
+    opacity: 1;
+    transform: translate(16px, 16px) scale(1);
+}
+
+.tooltip .tooltip-descripcion {
+    font-weight: 800;
+    font-size: 1.2rem;
+    color: var(--bg);
+}

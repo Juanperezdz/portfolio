@@ -1,0 +1,21 @@
+:root {
+    --bg: #FFFBEE;
+
+    --primary: rgb(44, 44, 44);
+
+    --secondary: #252525;
+
+    --border: #333333;
+
+    --shadow-small: 0 2px 8px rgba(0,0,0,.4);
+
+    --transition-time: .4s;
+}
+
+@font-face {
+    font-family: "studio-feixen-sans-variable";
+    src: url("../assets/fonts/studio-feixen-sans-variable.woff2") format("woff2");
+    font-weight: normal;
+    font-style: normal;
+}
+

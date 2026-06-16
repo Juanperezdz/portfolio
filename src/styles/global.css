@@ -1,0 +1,28 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    cursor: none;
+}
+
+body, html {
+    background-color: var(--bg);
+    font-family: "studio-feixen-sans-variable", sans-serif;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    scroll-behavior:smooth;
+}
+
+.page-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-grow: 1;
+    position: relative;
+    width: 100%;
+    box-sizing: border-box;
+    max-width: 2200px;
+    padding: 60px 10%;
+    margin: 0px auto;
+}
